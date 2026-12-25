@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+evidence/
+logs/
+*.task
+*.tflite
+*.mov
+*.mp4
+.DS_Store
+venv/
+env/
