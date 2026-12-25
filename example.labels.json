@@ -1,0 +1,8 @@
+{
+  "segments": [
+    {"start": 20.0, "end": 24.0, "label": "look_away"},
+    {"start": 40.0, "end": 44.0, "label": "look_away"},
+    {"start": 60.0, "end": 66.0, "label": "phone"},
+    {"start": 80.0, "end": 86.0, "label": "person"}
+  ]
+}

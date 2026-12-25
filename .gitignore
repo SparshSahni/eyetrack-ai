@@ -10,3 +10,6 @@ logs/
 .DS_Store
 venv/
 env/
+venv/
+proctor_review_log.json
+warning_beep.wav
